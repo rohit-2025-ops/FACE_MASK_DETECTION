@@ -1,0 +1,10 @@
+﻿*.pt
+*.pth
+*.h5
+*.pkl
+*.zip
+__pycache__/
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
